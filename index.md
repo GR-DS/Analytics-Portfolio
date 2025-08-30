@@ -11,7 +11,7 @@ Lavoro principalmente con Python e R, sviluppando progetti che spaziano da:
 - 📊 Analisi di sopravvivenza e mortalità (modelli Lee-Carter, Renshaw-Haberman, Kaplan- Meier, Cox)
 - 🔬 Progetti biomedici (modelli predittivi, reti neurali)
 - 💸 Clustering e classificazione 
-- 📉 Modellazione temporale su sterie storiche
+- 📉 Modellazione temporale su serie storiche
 - 🐶 Deep Learning su immagini
 - 🏘 Analisi demografica e territoriale (modelli predittivi GBM, RF,  GLM...)
 
