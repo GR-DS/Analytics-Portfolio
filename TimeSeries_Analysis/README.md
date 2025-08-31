@@ -1,5 +1,6 @@
 This folder contains time series analysis projects using R and Python. 
 
-- It includes a time series analysis of Tesla in R.
+- It includes a deep learning analysis on temporal data conducted using R.
+
 
 
