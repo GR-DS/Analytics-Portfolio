@@ -3,9 +3,6 @@ Data Science Projects using R and Python
 
 ---
 
-markdown
-Analytics Projects
-
 This repository contains a collection of data science and analytics projects developed using R and Python. The projects explore various domains including healthcare, economics, and finance, and apply techniques such as supervised learning, clustering, deep learning, and decision trees.
 
 Technologies & Tools
