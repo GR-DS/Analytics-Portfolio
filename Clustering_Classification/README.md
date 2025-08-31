@@ -1,1 +1,1 @@
-This folder contains a clustering and unsupervised learning project developed to distinguish genuine banknotes from counterfeit ones.
+This folder contains clustering and unsupervised learning projects developed using R and Python.
