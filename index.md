@@ -8,7 +8,7 @@ Mi occupo di analisi statistica e machine learning, con particolare interesse pe
   
 Lavoro principalmente con Python e R, sviluppando progetti che spaziano da:
 
-- 📊 Analisi di sopravvivenza e mortalità (modelli Lee-Carter, Renshaw-Haberman, Kaplan- Meier, Cox)
+- 📊 Analisi di sopravvivenza e mortalità (modelli Lee-Carter, Renshaw-Haberman, Kaplan-Meier, Cox)
 - 🔬 Progetti biomedici (modelli predittivi, reti neurali)
 - 💸 Clustering e classificazione 
 - 📉 Modellazione temporale su serie storiche
@@ -25,13 +25,13 @@ Ogni progetto è documentato nel mio repository GitHub con notebook o Rmd, codic
 📬 Contatti
 
 📞 +39 345 988 00 90  
-📧 [guarino.renata@blu.it]  
+📧 [renata.guarino@blu.it]  
 🔗 [LinkedIn](https://www.linkedin.com/in/renatag87/)  
 🌐 GitHub: [GR-DS](https://github.com/GR-DS)
 
 ---
 
-© 2025 Renata Guarino – Tutti i diritti riservati.  
+© 2025-2026 Renata Guarino – Tutti i diritti riservati.  
 Questo portfolio, inclusi i codici, i testi e le visualizzazioni, è opera originale dell'autrice.  
 Non è consentito copiare, riprodurre o distribuire i contenuti senza autorizzazione esplicita.
 
